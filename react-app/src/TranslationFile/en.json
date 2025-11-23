@@ -1,0 +1,43 @@
+{
+  "quiz_title": "Discover Your Personality",
+  "progress_complete": "% completed",
+  "question_label": "Question",
+  "previous": "Previous",
+  "next": "Next",
+  "show_result": "Show Result",
+  "input_error_empty": "{{count}} field(s) are incomplete. You must fill all fields from 1 to 5",
+  "input_error_duplicate": "Numbers {{nums}} are duplicated. All numbers must be different",
+  "input_error_hint": "You can edit your current answer or choose another number",
+  "personality_traits": [
+    ["Imaginative", "Calm", "Cautious", "Friendly", "Fast"],
+    ["Curious", "Kind", "Careful", "Playful", "Decisive"],
+    ["Innovative", "Good Listener", "Precise", "Optimistic", "Result-Oriented"],
+    ["Creative", "Relaxed", "Careful", "Likes People", "Confident"],
+    ["Problem Solver", "Patient", "Serious", "Warm", "Likes Challenges"]
+  ],
+  "status_messages": {
+    "loading_error": "Failed to load quiz status",
+    "parsing_error": "Failed to parse saved data"
+  },
+  "messages": {
+    "quiz_completed": "The quiz has already been completed. The result will be displayed directly."
+  },
+  "placeholders": {
+    "input_number": "Enter a number from 1 to 5"
+  },
+  "errors": {
+    "repeated_number": "Number {{val}} is already used in this question. Each number must be unique"
+  },
+    "final_result_button": "Show Final Result",
+  "result_heading": "Your Result: {{type}}",
+  "result_description": "You can now download a PDF that describes your personality in detail",
+  "download_pdf": "Download PDF File",
+  "result_not_available_heading": "Your Result: {{type}}",
+  "result_not_available_description": "Sorry, there is currently no PDF file available for this result.",
+  "submission_success": "Result submitted successfully",
+  "submission_failed": "Submission failed:",
+  "submission_error": "Error during submission:",
+  "pdf_not_found": "PDF URL not found for this type",
+  "calculating_result": "Calculating result..."
+
+}
